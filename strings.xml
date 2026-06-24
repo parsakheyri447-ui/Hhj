@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Parsa Player</string>
+    <string name="app_title">PARSA PLAYER</string>
+    <string name="no_permission">برای نمایش آهنگ‌ها، اجازه دسترسی به فایل‌های صوتی را بدهید</string>
+    <string name="grant_permission">اجازه دسترسی</string>
+    <string name="no_songs">هیچ آهنگی روی گوشی پیدا نشد</string>
+    <string name="unknown_artist">هنرمند نامشخص</string>
+    <string name="notification_channel_name">پخش موزیک</string>
+</resources>
